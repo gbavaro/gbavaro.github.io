@@ -1,6 +1,6 @@
 # Guy Bavaro: official public career summary
 
-Updated: 2026-10-25
+Updated: 2026-12-05
 Canonical profile: https://gbavaro.github.io/
 Executive profile: https://gbavaro.github.io/executive/
 Name: Guy Bavaro
@@ -14,7 +14,7 @@ Location: New York metropolitan area; global commercial scope
 
 ## Professional biography
 
-Guy Bavaro builds commercial operations and scales revenue across technology and media businesses by creating mutually beneficial business ecosystems. Across Electronic Arts, X / xAI, Snap Inc., Microsoft, and Yahoo, he builds teams, partnerships, and operating models that turn shared commercial interests into revenue and prepare organizations for what comes next.
+Guy Bavaro leads global agency development and ad tech partnerships at Electronic Arts. He has led agency and commercial teams at X / xAI, Snap, Microsoft, and Yahoo.
 
 ## Aggregate career outcomes
 
@@ -25,7 +25,7 @@ Source: https://gbavaro.github.io/executive/#outcomes
 
 ### Building the Commercial Foundation for Growth
 
-At Electronic Arts, I lead Global Agency Development and Advertising Technology Partnerships, building the demand, relationships, and capabilities that support advertising revenue growth.
+At Electronic Arts, I lead global agency development and ad tech partnerships, connecting brands with gaming audiences and helping grow EA’s advertising business.
 
 My teams connect EA’s participating audiences with advertiser objectives and agency planning, buying, and activation. Working with Sales and cross-functional leaders, we remove barriers to investment and develop partnerships that create value for EA and its partners. My focus is making advertiser adoption easier and commercial growth repeatable.
 
@@ -51,23 +51,23 @@ Source: https://gbavaro.github.io/#snap-revenue
 
 ### Electronic Arts
 
-Global Head, Agency Development & Ad Tech Partnerships. I lead global agency relationships and advertising technology partnerships that expand advertiser investment and grow Electronic Arts’ advertising business.
+Global Head, Agency Development & Ad Tech Partnerships. Lead EA’s global agency relationships and ad tech partnerships. Work with Sales and technology partners to help brands plan, buy, and measure advertising in gaming.
 
 ### X / xAI
 
-Global Head, Agency Development and Advertising Partnerships. Led global agency development and sales partnerships at X, bringing together commercial team leadership, holding-company strategy, commercial negotiations, and advertising technology business development.
+Global Head, Agency Development and Advertising Partnerships. Led the global agency team and held responsibility for holding-company ad revenue. Negotiated commercial agreements and helped bring real-time audience signals into agency workflows.
 
 ### Snap Inc.
 
-Global Agency Development. Led global agency partnerships, executive holding-company relationships, and commercial programs supporting investment and adoption across mobile, social, and augmented reality advertising.
+Global Agency Development. Led global agency partnerships and the team responsible for agency ad revenue. Helped agencies adopt mobile, social, and augmented reality advertising.
 
 ### Microsoft
 
-Advertising Sales & Agency Development Leadership. Led advertising sales and agency development organizations, developed leaders, and built commercial partnerships across search, video, and digital advertising.
+Advertising Sales & Agency Development Leadership. Led advertising sales and agency development teams. Built commercial partnerships across search, video, and digital advertising.
 
 ### Yahoo
 
-Global Agency Development. Led global agency development, trading strategy, and business development supporting search, content, and native advertising.
+Global Agency Development. Led agency development, trading strategy, and business development across search, content, and native advertising.
 
 ## Business leadership
 
